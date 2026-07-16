@@ -8,11 +8,10 @@ public class NavigationService : INavigationService
     {
         return new List<MenuSection>
         {
-            new() { Title = "Home", Route = "/", Order = 1 },
-            new() { Title = "Experiências", Route = "/Experiencias", Order = 2 },
-            new() { Title = "Habilidades", Route = "/Habilidades", Order = 3 },
-            new() { Title = "Sobre mim", Route = "/SobreMim", Order = 4 },
-            new() { Title = "Contato", Route = "/Contato", Order = 5 }
+            new() { Title = "Experiências", Route = "/Experiencias", Order = 1 },
+            new() { Title = "Habilidades", Route = "/Habilidades", Order = 2 },
+            new() { Title = "Sobre mim", Route = "/SobreMim", Order = 3 },
+            new() { Title = "Contato", Route = "/Contato", Order = 4 }
         }.OrderBy(m => m.Order);
     }
 }
